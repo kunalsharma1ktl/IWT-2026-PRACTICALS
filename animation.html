@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title><style>
+div{height: 200px;
+    width: 200px;
+    background-color: red;
+    border: 4px solid green; 
+    animation-name: myAnimation;
+    animation-duration: 4s;
+    animation-fill-mode: forwards;
+   /* animation-delay: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: 3;
+    animation-direction: reverse;
+*/
+/*animation:myAnimation 4s 2s linear 3 reverse ;*/ /* SHORT HAND PROPERTY*/
+
+}
+@keyframes myAnimation {
+  from {background-color: purple;
+          transform: tranaslateX(0px);}
+  to {background-color: yellow;
+    transform: translateX(300px);
+}
+
+    </style>
+</head>
+<body>
+    <div> RAM RAM BHAI </div>
+</body>
+</html>
